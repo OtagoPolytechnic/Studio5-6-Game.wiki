@@ -1,0 +1,38 @@
+This is where you will find relevant templates to meet our standards
+
+## Code Review
+
+``` # Code Review
+
+## Functional Requirements
+_Is the application fit for purpose? Does it meet the the user’s requirements and properly address the issue?_  
+
+ - (EnterTextHere)
+
+
+## Legibility and Style
+_Uses agreed coding standards/conventions? Readable, consistent and well-structured with useful comments?_  
+
+ - (EnterTextHere)
+
+_Any repetitive code that could be refactored? (DRY)_  
+
+ - (EnterTextHere)
+
+
+## Correctness of the Code
+_Is the code reliable, giving same results every time it runs? Does it function correctly?_  
+
+ - (EnterTextHere)
+
+
+## Implementation
+_Any notable performance/speed issues? Compatibility and Responsiveness on other platforms ?_  
+
+ - (EnterTextHere)
+
+
+# Final Comments
+
+ - (EnterTextHere)
+```
