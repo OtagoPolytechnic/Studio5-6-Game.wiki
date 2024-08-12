@@ -8,7 +8,7 @@ Code Reviews will begin by Monday Studio class.
 ## Issues
 | Description                    | Issue link    |       
 |-------------------------------|----------------|
-| Tile-map Layout               |                                    
+| Static Room Layout            | [Static Room Layout](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/20)                                
 | Lantern                       | [Lantern](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/2)                                  
 | Treasure Chests               | [Treasure](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/4)                                 
 | End Room                      | [End Room ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/19)                               
@@ -24,7 +24,7 @@ Code Reviews will begin by Monday Studio class.
 ## Assignments
 
 #### Erika
-- Tilemap Layout
+- [Static Room Layout](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/20)
 
 #### Chase
 - [Upgrade System](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/14)
