@@ -9,12 +9,12 @@ Code Reviews will begin by Monday Studio class.
 | Description                    | Issue link    |       
 |-------------------------------|----------------|
 | Tile-map Layout               |                                    
-| Lantern                       |                                   
-| Treasure Chests               |                                  
+| Lantern                       | [Lantern](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/2)                                  
+| Treasure Chests               | [Treasure](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/4)                                 
 | End Room                      |                                  
-| Enemy Types                   |                                  
-| Boss                          |                                 
-| Upgrade System                |                                    
+| Enemy Types                   | [Enemy Types](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/10)                                
+| Boss                          | [Boss](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/12)                                
+| Upgrade System                | [Upgrade System](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/14)                                   
 | Points to Gold                |            
 
 
@@ -24,16 +24,19 @@ Code Reviews will begin by Monday Studio class.
 ## Assignments
 
 #### Erika
-- #TBD
+- Tilemap Layout
 
 #### Chase
-- #TBD
+- [Upgrade System](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/14)
 
 #### Lorna
-- #TBD
+- [Treasure](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/4) 
+- End Room
+- Point to Gold
 
 #### Yousef
-- #TBD
+- [Enemy Types](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/10)
+- [Boss](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/12)
 
 #### Jun
-- #TBD
+- [Lantern](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/2)
