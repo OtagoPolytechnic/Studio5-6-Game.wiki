@@ -1,31 +1,25 @@
 ## Discussion
 
-TBD
+Some of the Issues that were started in Sprint 1 need to be continued / expanded upon in Sprint 2.
+Issues should be aimed to be completed by Sunday 11:59pm
+Code Reviews will begin by Monday Studio class.
+
 
 ## Issues
-| Description                   | Story Points | Issue link           |
-|-------------------------------|--------------|----------------------|
-| TBD                           | TBD          | #TBD                 |
+| Description                    | Issue link    |       
+|-------------------------------|----------------|
+| Tile-map Layout               |                                    
+| Lantern                       |                                   
+| Treasure Chests               |                                  
+| End Room                      |                                  
+| Enemy Types                   |                                  
+| Boss                          |                                 
+| Upgrade System                |                                    
+| Points to Gold                |            
 
 
-## Bugs
-| Description                   | Story Points | Issue link           |
-|-------------------------------|--------------|----------------------|
-| TBD                           | TBD          | #TBD                 |
 
 
-## Velocity
-
-**Current Sprint**
-- Bugs: TBD
-- Features: TBD
-- Total: TBD
-
-**Previous sprint**
-
-- Bugs: TBD
-- Features: TBD
-- Total: TBD
 
 ## Assignments
 
