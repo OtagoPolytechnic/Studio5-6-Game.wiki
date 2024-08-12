@@ -15,7 +15,7 @@ Code Reviews will begin by Monday Studio class.
 | Enemy Types                   | [Enemy Types](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/10)                                
 | Boss                          | [Boss](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/12)                                
 | Upgrade System                | [Upgrade System](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/14)                                   
-| Points to Gold                |            
+| Points to Gold                | [TBD]()          
 
 
 
