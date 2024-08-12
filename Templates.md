@@ -71,15 +71,19 @@ TBD
 
 ## Assignments
 
-#### Rohan
+#### Erika
 - #TBD
 
-#### Kyle
+#### Chase
 - #TBD
 
-#### Alex
+#### Lorna
 - #TBD
 
-#### Palin
+#### Yousef
 - #TBD
+
+#### Jun
+- #TBD
+
 ```
