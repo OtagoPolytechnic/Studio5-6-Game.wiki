@@ -8,10 +8,10 @@ The deadline for Code Reviews is by Thursday Studio class where we will merge ou
 ## Issues
 | Description                    | Issue link    |       
 |-------------------------------|----------------|
-|  Rework Enemies         |                           
+|  Rework Enemies         |         [Rework Enemies   ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/34)              
 |  Removing Old Systems                | 
 |  Boss Keys                 |                 
-|  Game Over                |                              
+|  Game Over  / Victory Screen     [Game Over / Victory UI](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/33)          |                              
 |  Enemy Spawnpoints                         |                               
 |  Boss Enemy              |                                   
 | Enemy Player Detection           |         
@@ -23,14 +23,14 @@ The deadline for Code Reviews is by Thursday Studio class where we will merge ou
 ## Assignments
 
 #### Erika
-- [Rework Enemies](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/)
+- [Rework Enemies](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/34)
 
 #### Chase
 - [Removing Old Systems](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/)
 - [Boss Keys](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/)
 
 #### Lorna
-- [Game Over](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/)
+- [Game Over](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/33)
 
 
 #### Yousef
