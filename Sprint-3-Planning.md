@@ -11,7 +11,7 @@ The deadline for Code Reviews is by Thursday Studio class where we will merge ou
 |  Rework Enemies         |         [Rework Enemies   ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/34)              
 |  Removing Old Systems                | 
 |  Boss Keys                 |                 
-|  Game Over  / Victory Screen     [Game Over / Victory UI](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/33)          |                              
+|  Game Over  / Victory Screen   |  [Game Over / Victory UI](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/33)          |                              
 |  Enemy Spawnpoints                         |                               
 |  Boss Enemy              |                                   
 | Enemy Player Detection           |         
