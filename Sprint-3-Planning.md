@@ -9,8 +9,8 @@ The deadline for Code Reviews is by Thursday Studio class where we will merge ou
 | Description                    | Issue link    |       
 |-------------------------------|----------------|
 |  Rework Enemies         |         [Rework Enemies   ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/34)              
-|  Removing Old Systems                | 
-|  Boss Keys                 |                 
+|  Removing Old Systems         |      [Removing Old Features ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/36) | 
+|  Boss Keys                 |       [Boss Keys](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/35)         
 |  Game Over  / Victory Screen   |  [Game Over / Victory UI](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/33)          |                              
 |  Enemy Spawnpoints                         |                               
 |  Boss Enemy              |                                   
@@ -26,8 +26,8 @@ The deadline for Code Reviews is by Thursday Studio class where we will merge ou
 - [Rework Enemies](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/34)
 
 #### Chase
-- [Removing Old Systems](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/)
-- [Boss Keys](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/)
+- [Removing Old Systems](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/36)
+- [Boss Keys](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/35)
 
 #### Lorna
 - [Game Over](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/33)
