@@ -1,9 +1,12 @@
 ## Discussion
 
-Some of the Issues that were started in Sprint 1 need to be continued / expanded upon in Sprint 2.
-Issues should be aimed to be completed by Sunday 11:59pm
-Code Reviews will begin by Monday Studio class.
-The deadline for Code Reviews is by Thursday Studio class where we will merge our features.
+The Enemy Feature from sprint 2 will be finished for sprint 3.  
+Like Sprint 2 we should be aiming to complete our features by Sunday 11:59pm.
+
+The Code Review Half of the sprint will officially begin on Monday during the 1pm Studio class.  
+The team has also agreed to set a deadline for Code Reviews by Thursday where we will  
+Deploy the next build during the 1pm
+Studio class.
 
 ## Issues
 | Description                    | Issue link    |       
