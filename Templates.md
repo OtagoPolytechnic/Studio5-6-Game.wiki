@@ -36,38 +36,24 @@ _Any notable performance/speed issues? Compatibility and Responsiveness on other
 
  - (EnterTextHere)
 ```
-
-## Sprint Planning
-
-```
 ## Discussion
 
-TBD
+Due to the play testing at the end of this sprint we will priotise the core parts of the gameplay
+The Boss is a high priority to be the end of the gameplay loop. We also need to make sure the enemies spawn correctly.  The remainder of the issues are to ensure the user can understand the game including updating the tutorial and a prompt for the boss door. 
 
 ## Issues
-| Description                   | Story Points | Issue link           |
-|-------------------------------|--------------|----------------------|
-| TBD                           | TBD          | #TBD                 |
+| Description                   | Issue link           |
+|-------------------------------|----------------------|
+
+
+ 
 
 
 ## Bugs
-| Description                   | Story Points | Issue link           |
-|-------------------------------|--------------|----------------------|
-| TBD                           | TBD          | #TBD                 |
+| Description            |      Issue link           |
+|------------------------|----------------------------|
 
 
-## Velocity
-
-**Current Sprint**
-- Bugs: TBD
-- Features: TBD
-- Total: TBD
-
-**Previous sprint**
-
-- Bugs: TBD
-- Features: TBD
-- Total: TBD
 
 ## Assignments
 
@@ -85,5 +71,3 @@ TBD
 
 #### Jun
 - #TBD
-
-```
