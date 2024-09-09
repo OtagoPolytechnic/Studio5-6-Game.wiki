@@ -9,7 +9,7 @@ The Boss is a high priority to be the end of the gameplay loop so the team has a
 | Boss                                 |[Boss   ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/12)              | 
 | Door Prompt | Link |
 | Princess Collider | Link |
-| Randomise Cat | Link |
+| Randomize Item Locations | [Randomize item locations](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/47) |
 | Update Tutorial | [Tutorial](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/32) | 
  
 
@@ -17,23 +17,23 @@ The Boss is a high priority to be the end of the gameplay loop so the team has a
 ## Bugs
 | Description            |      Issue link           |
 |------------------------|----------------------------|
-| Enemies spawn Fix | Link |
+| Enemies spawn Fix | [Enemies spawn Fix](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/45) |
 
 
 ## Assignments
 
 #### Erika
-- Boss Enemy
+- [Boss   ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/12)           
 
 #### Chase
-- Tutorial 
-- Randomize Item Locations
+- [Tutorial ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/32)
+- [Randomize Item Locations](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/47)
 
 #### Lorna
 - Princess Collider
 
 #### Yousef
--  Enemies spawn Fix 
+-  [Enemies spawn Fix ](https://github.com/OtagoPolytechnic/Studio5-6-Game/issues/45)
 
 #### Jun
 - Boss Door Prompt
